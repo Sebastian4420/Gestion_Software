@@ -1,0 +1,5 @@
+.epn-error-text {
+  font-size: 0.8rem;
+  color: var(--epn-error);
+  margin-top: 0.125rem;
+}
